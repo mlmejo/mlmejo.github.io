@@ -143,6 +143,8 @@
   .badge { display: inline-block; margin-top: 14px; font-size: 12px; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
   .wins { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .win { padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+  .win.award { grid-column: 1 / -1; }
+  .win.award .badge { margin: 0 0 10px; }
   .win h4 { margin: 0 0 6px; font-size: 15px; }
   .win p { margin: 0; color: var(--muted); font-size: 14px; }
 
@@ -307,6 +309,11 @@
         <div class="win">
           <h4>Team practice</h4>
           <p>Code review, ticket refinement and testing as part of an agile product team.</p>
+        </div>
+        <div class="win award">
+          <span class="badge">Award</span>
+          <h4>Bug Squasher</h4>
+          <p>Recognition of exceptional responsiveness and problem-solving in promptly addressing and resolving reported bugs to ensure system reliability and minimize disruptions.</p>
         </div>
       </div>
     </div>
